@@ -1,0 +1,52 @@
+       Personal Portfolio site built with Chatgpt plus Vibe coding
+
+1.0                      FIRST PROMPT
+Hey chat, I'm a new web developer and I want to build a one page personal portfolio website having my name Cynthia as the brand then Home, About, Services, Skills and Contact on the all on the header. I'm a Lady so choose a very vibrant color that may suit my personality. Keep it clean and responsive for all screen types.
+1.1                    VIBE ENGINEER
+1.1.1 Changed header color gradiant  from #ff4fa2 to #5656c2and from #b14dff to #877e7e
+1.1.2 Increased logo font from 1.5rem to 2rem.
+1.1.3 Change hover color effect from #ffe4f2 to blue
+1.1.4 Added and styled contact link.
+2.0                    SECOND PROMPT
+Create a Hero section, for the Hero section add an image of me as the background cover and link my CV to the hero section.
+2.1                    VIBE ENGINEER
+2.1.1 Changed viewport height from 100vh to 90vh
+2.1.2 Changed h2 color from #ff7ac6 to #5454f5
+2.1.3 Changed download button color from #ff4fa2 to #7070e5
+3.0                    THIRD PROMPT
+Create cards box of projects I have completed, each card box should show a high level summary of what the project set out to solve, example of projects I have completed are Cynthia's Bistro...it is a restaurant that serve some Italian delicacies, Multipurpose website...This is where you dine, shop for clothing and shop for fruits with shopping cards displaying some discounts, lastly a portfolio website... showing some services, price tags. create it to have an overlay over an image of the landing page and a call to action button that says 'view more'.
+3.1                     VIBE ENGINEER
+3.1.1 Changed the card height from 100% to 80% Reduced the height of project cards to better fit the content and improve visual balance.
+changed the call to action button from #ff4fa2
+3.1.2 Reduced padding for better button size and appearance.
+3.1.3 Adjusted section description color from #5f17be to #5454f5 and font size from 1rem to 1.5rem for better readability and visual hierarchy.
+3.1.4 Changed padding from 1000px to 3rem and background color 
+4.0                     FOURTH PROMPT
+create another 4 cards showcasing my skills and the title show be 'SKILLS'... HTML, CSS, GIT and TAILWIND. each box show have the logo and the skill name on it, keep it clean and neat
+4.1                     VIBE ENGINEER
+4.1.1 Adjusted section description color from #5f17be to #5454f5.
+4.1.2 Adjusted individual color icons all to #1572b6.
+4.1.3 Changed the Skill paragraph color to black
+5.0                     FIFTH PROMPT
+I want to write about me in the #about section and I want a brief explanation about myself, in medium to big screen, I want my image and content about me to stay sided by side while in small screen I want it to stack one on top of the other basically making it responsive.
+5.1                     VIBE ENGINEER
+5.1.1 Changed background color
+5.1.2 Changed h2 text color
+5.1.3 changed the about me section padding from 100px to 3rem.
+5.1.4 Changed the about content from pink to #5454f5
+6.0                      SIXTH PROMPT
+I want to create the contact section, having form where clients can reach out from, having name, email, phone number and message box, each the text area should have a place holder giving a hint of what clients are supposed to fill. Before that, write a short paragraph using p tag or article tag telling them how to reach me.
+6.1                      VIBE ENGINEER
+6.1.1 Changed padding and background color to better match the overall theme and create a distinct section for contact information.
+6.1.2 Changed the section h2 color from #b14dff to #5454f5 to better match the overall theme and create a cohesive look with the rest of the website.
+6.1.3 Adjusted intro text color from #555 to black and line height for better readability and visual appeal
+6.1.4 Added contact container to help put contact form together.
+6.1.5 Added label for name, phone number, email and message.
+6.1.6 Added phone number as example at placeholder instead of Enter your phone number.
+6.1.7 Reduced gap between form elements from 30px to 0.8rem for a more compact and visually appealing layout and added padding and background color to the form container to create a distinct section for the contact form and improve overall aesthetics.
+6.1.8 Added styling for labels to improve form accessibility and visual hierarchy
+6.1.8 Changed send button background from linear-gradient 90deg #ff4fa2,#b14dff to #7070e5 to better match the overall theme and added a hover effect for better interactivity.
+7.0                         SEVENTH PROMPT
+Create a matching footer, having social media links including logo and some contact link Brand name (Cynthia),Short description, Social media icons, Contact links and Copyright.
+7.1                          VIBE ENGINEER
+7.1.1 Changed padding and background color to better match the header background section for the footer.

@@ -1,0 +1,845 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#efece9;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 8%;
+
+   /* change header color */
+    background:linear-gradient(
+      90deg,
+      #5656c2,
+      #877e7e
+    );
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Brand Name */
+/*increased logo font size*/
+.logo{
+    color:white;
+    font-size:2rem;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Navigation Links */
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+/* change hover color*/
+.nav-links a:hover{
+    color:blue;
+}
+
+/*added styling for contact button to make it more prominent and visually appealing*/
+
+.contacts a{
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem 2rem;
+    background-color: #7070e5;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.contacts a:hover{
+    background-color: #e63d90;
+    color: white;
+    transition: 0.3s ease-in;
+}
+
+/* Mobile Icon */
+.menu-toggle{
+    display:none;
+    color:white;
+    font-size:1.8rem;
+    cursor:pointer;
+}
+
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media(max-width:768px){
+
+    .nav-links{
+        display:none;
+    }
+    .contacts{
+        display: none;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .logo{
+        font-size:1.5rem;
+    }
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero{
+    /* changed viewport height*/
+    height:90vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    /* Replace with your image path */
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ),
+    /*added image*/
+    url("./image/cynthia-png.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+
+    padding:20px;
+}
+
+/* Hero Content */
+.hero-content{
+    max-width:700px;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+/*changed subheading color to better match the overall theme and adjusted font size for better visual hierarchy*/
+
+.hero-content h2{
+    color:#5454f5;
+    margin-bottom:20px;
+    font-size:1.8rem;
+}
+
+.hero-content p{
+    line-height:1.8;
+    margin-bottom:30px;
+    font-size:1.1rem;
+}
+
+/* Buttons */
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+/* Changed primary button color to better match the overall theme and added a hover effect for better interactivity */
+
+.primary-btn{
+    background:#7070e5;
+    color:white;
+}
+
+.primary-btn:hover{
+    background:#e63d90;
+}
+
+.secondary-btn{
+    border:2px solid white;
+    color:white;
+}
+
+.secondary-btn:hover{
+    background:white;
+    color:#333;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:2.7rem;
+    }
+
+    .hero-content h2{
+        font-size:1.3rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+    }
+}
+
+@media(max-width:480px){
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    .hero-content h2{
+        font-size:1.1rem;
+    }
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+/* Changed padding and background color to better match the overall theme and create a distinct section for about me */
+
+.about{
+    padding:3rem;
+    background: #efece9;
+}
+
+.about .section-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.about .section-heading h2{
+    font-size:2.5rem;
+    color:#5454f5;
+}
+
+/* Layout */
+
+.about-container{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:60px;
+}
+
+/* Image */
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    max-width:450px;
+    border-radius:20px;
+    display:block;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Content */
+
+.about-content{
+    flex:1;
+}
+
+.about-content h3{
+    font-size:2rem;
+    color:#5454f5;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    color:#555;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:768px){
+
+    .about{
+        padding:70px 5%;
+    }
+
+    .about-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-content h3{
+        font-size:1.6rem;
+    }
+
+    .about-image img{
+        max-width:350px;
+        margin:auto;
+    }
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+/* Changed padding and background color */
+.projects{
+    padding:3rem;
+    background: #efece9;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-heading h2{
+    font-size:2.5rem;
+    color:#5454f5;
+    margin-bottom:10px;
+}
+/* Adjusted section description color and font size for better readability and visual hierarchy */
+.section-heading p{
+    color:black;
+    font-size:1.5rem;
+}
+
+/* Grid Layout */
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+    gap:30px;
+}
+
+/* Project Card */
+
+/* Reduced the height of project cards to better fit the content and improve visual balance from 350px to 250px */
+.project-card{
+    position:relative;
+    height:250px;
+    border-radius:20px;
+    overflow:hidden;
+    cursor:pointer;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.project-card img{
+    width:100%;
+    height: 100%;
+    object-fit:cover;
+    transition:0.5s ease;
+}
+
+/* Overlay */
+
+.overlay{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:25px;
+
+    color:white;
+
+    opacity:0;
+
+    transition:0.5s ease;
+}
+
+/* Hover Effects */
+
+.project-card:hover .overlay{
+    opacity:1;
+}
+
+.project-card:hover img{
+    transform:scale(1.1);
+}
+
+.overlay h3{
+    font-size:1.8rem;
+    margin-bottom:15px;
+}
+
+.overlay p{
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+/* Button */
+/* Changed button color to better match the overall theme and added a hover effect for better interactivity */
+
+.view-btn{
+    text-decoration:none;
+    background:#7070e5;
+    color:white;
+    /* Adjusted padding for better button size and appearance */
+    padding:12px 20px;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s ease;
+}
+
+.view-btn:hover{
+    background:#b14dff;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .projects{
+        padding:70px 5%;
+    }
+
+    .section-heading h2{
+        font-size:2rem;
+    }
+
+    .project-card{
+        height:350px;
+    }
+}
+
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills{
+    /* Changed padding and background color */
+    padding:3rem;
+    background:#efece9;
+}
+
+.skills .section-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.skills .section-heading h2{
+    font-size:2.5rem;
+    color:#5454f5;
+    margin-bottom:10px;
+}
+
+.skills .section-heading p{
+    color:black;
+}
+
+/* Skills Grid */
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:25px;
+}
+
+/* Skill Card */
+
+.skill-card{
+    background:#fff;
+
+    padding:40px 20px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+    transition:0.3s ease;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+}
+
+/* Icons */
+
+.skill-card i{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+/* Individual Icon Colors */
+
+.fa-html5{
+    color:#1572b6;
+}
+
+.fa-css3-alt{
+    color:#1572b6;
+}
+
+.fa-git-alt{
+    color:#1572b6;
+}
+
+.fa-wind{
+    color:#1572b6;
+}
+
+/* Skill Name */
+
+.skill-card h3{
+    font-size:1.2rem;
+    color:#333;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .skills{
+        padding:70px 5%;
+    }
+
+    .skills .section-heading h2{
+        font-size:2rem;
+    }
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+/* Changed padding and background color to better match the overall theme and create a distinct section for contact information*/
+.contact{
+    padding:3rem;
+    background:#efece9;
+}
+
+.contact .section-heading{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.contact-container{
+    max-width:700px;
+    padding: 4rem;
+    border-radius: 20px;
+    background-color: rgba(135, 126, 126, 0.3);
+    margin:0 auto;
+}
+
+/* changed section heading color to better match the overall theme and create a cohesive look with the rest of the website */
+.contact .section-heading h2{
+    font-size:2.5rem;
+    color:#5454f5;
+}
+
+/* Intro Text */
+
+.contact-intro{
+    max-width:700px;
+    margin:0 auto 40px;
+    text-align:center;
+}
+ 
+/* Adjusted intro text color and line height for better readability and visual appeal */
+.contact-intro p{
+    color:black;
+    line-height:1.8;
+}
+
+/* Contact Form */
+/* Reduced gap between form elements for a more compact and visually appealing layout and added padding and background color to the form container to create a distinct section for the contact form and improve overall aesthetics */
+.contact-form{
+    max-width:700px;
+    margin:auto;
+
+    display:flex;
+    flex-direction:column;
+    gap:0.8rem;
+}
+
+/* Inputs and Textarea */
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    padding:16px 20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:white;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+    font-size:1rem;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+/* Focus Effect */
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border:2px solid #ff4fa2;
+}
+
+/* Placeholder */
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder{
+
+    color:#888;
+}
+
+/* Button */
+
+/* Changed button color to better match the overall theme and added a hover effect for better interactivity */
+
+.contact-form button{
+
+    border:none;
+
+    background:#7070e5;
+
+    color:white;
+
+    padding:16px;
+
+    border-radius:12px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(222, 208, 233, 0.3);
+}
+/* Added styling for labels to improve form accessibility and visual hierarchy */
+label{
+    font-weight:600;
+    color:#2b2a2a;
+}
+/* Responsive */
+
+@media(max-width:768px){
+
+    .contact{
+        padding:70px 5%;
+    }
+
+    .contact .section-heading h2{
+        font-size:2rem;
+    }
+}
+
+/* =========================
+   FOOTER SECTION
+========================= */
+
+.footer{
+    /* Changed padding and background color to better match the header background section for the footer */
+
+    background:linear-gradient(
+        90deg,
+        #5656c2,
+        #877e7e
+    );
+
+    color:white;
+
+    padding:60px 8% 20px;
+}
+
+/* Footer Layout */
+
+.footer-content{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+    gap:40px;
+
+    margin-bottom:40px;
+}
+
+/* Brand */
+
+.footer-brand h3{
+
+    font-size:2rem;
+
+    margin-bottom:15px;
+}
+
+.footer-brand p{
+
+    line-height:1.8;
+}
+
+/* Contact */
+
+.footer-contact h4,
+.footer-socials h4{
+
+    margin-bottom:15px;
+}
+
+.footer-contact{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+.footer-contact a{
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:0.3s;
+}
+
+.footer-contact a:hover{
+
+    opacity:0.8;
+}
+
+/* Social Icons */
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+}
+
+.social-icons a{
+
+    width:45px;
+    height:45px;
+
+    background:rgba(255,255,255,0.2);
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:1.2rem;
+
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+
+    background:white;
+
+    color:#b14dff;
+
+    transform:translateY(-5px);
+}
+
+/* Footer Bottom */
+
+.footer-bottom{
+
+    border-top:1px solid rgba(255,255,255,0.3);
+
+    padding-top:20px;
+
+    text-align:center;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .footer{
+
+        padding:50px 5% 20px;
+    }
+
+    .footer-content{
+
+        text-align:center;
+    }
+
+    .social-icons{
+
+        justify-content:center;
+    }
+}
