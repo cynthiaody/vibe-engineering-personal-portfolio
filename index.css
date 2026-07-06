@@ -439,7 +439,7 @@ body{
 
 /* Responsive */
 
-@media(max-width:768px){
+@media(min-width:768px){
 
     .projects{
         padding:70px 5%;
@@ -452,7 +452,16 @@ body{
     .project-card{
         height:350px;
     }
+
+   .projects-container {
+        /* Enforces exactly 2 columns split evenly */
+        grid-template-columns: repeat(2, 1fr); 
+        
+        /* Enforces exactly 2 rows (auto adapts height based on your content card size) */
+        grid-template-rows: repeat(2, auto); 
+    };
 }
+
 
 /* =========================
    SKILLS SECTION
